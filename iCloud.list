@@ -1,0 +1,17 @@
+# iCloud DIRECT rules for Quantumult X
+# Import as a remote filter or reference from your Quantumult X configuration.
+# Keep these rules above broader Apple / proxy rules.
+
+# iCloud services: sync, Drive, Photos, Backup, CloudKit
+HOST-SUFFIX,icloud.com,DIRECT
+HOST-SUFFIX,icloud-content.com,DIRECT
+HOST-SUFFIX,icloud.com.cn,DIRECT
+HOST-SUFFIX,icloud.apple.com,DIRECT
+HOST-SUFFIX,apple-cloudkit.com,DIRECT
+HOST-SUFFIX,apple-livephotoskit.com,DIRECT
+
+# Apple Account authentication used by iCloud
+HOST,account.apple.com,DIRECT
+HOST,idmsa.apple.com,DIRECT
+HOST,gsa.apple.com,DIRECT
+HOST,appleid.cdn-apple.com,DIRECT
